@@ -11,10 +11,10 @@ Public website for Citrus Leads, a month-to-month lead-generation subscription f
 
 ```bash
 npm install
-env -u DATABASE_URL npm run dev
+npm run dev
 ```
 
-Inquiry submissions are stored in Postgres when `DATABASE_URL` is set, and in local PGlite otherwise.
+The consultation form validates the shop details, then opens a prefilled email to Kenny or a click-to-call link. The site stores no inquiry data.
 
 ## Production build
 

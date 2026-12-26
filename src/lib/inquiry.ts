@@ -92,3 +92,17 @@ export function validateInquiry(input: InquiryInput): {
     },
   };
 }
+
+export function buildInquiryMailto(data: InquiryRecord): string {
+  const subject = `Market check request from ${data.companyName}`;
+  const body = [
+    `Name: ${data.name}`,
+    `Company: ${data.companyName}`,
+    `Phone: ${data.phone}`,
+    `Email: ${data.email}`,
+    `Service area: ${data.serviceArea}`,
+    `Monthly lead goal: ${data.monthlyLeadGoal}`,
+  ].join("\n");
+
+  return `mailto:kenny@citrusleads.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
