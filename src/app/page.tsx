@@ -1,5 +1,12 @@
+import { Suspense } from "react";
+import { io } from "next/cache";
 import { InquiryForm } from "@/components/InquiryForm";
 import { MobileMenu } from "@/components/MobileMenu";
+
+async function Copyright() {
+  await io();
+  return <p className="copyright">© {new Date().getFullYear()} Citrus Leads</p>;
+}
 
 const faqs = [
   {
@@ -16,7 +23,7 @@ const faqs = [
   },
   {
     q: "How fast do leads start?",
-    a: "After a free market check and campaign setup, leads begin once ads are live in your area. Timing depends on coverage, budget, and local demand. Kenny will walk through a realistic start plan on the call.",
+    a: "After a free market check and campaign setup, leads begin once ads are live in your area. Timing depends on coverage, budget, and local demand. Kenneth will walk through a realistic start plan on the call.",
   },
   {
     q: "What kinds of leads do you send?",
@@ -150,7 +157,7 @@ export default function Home() {
                 <span>01</span>
                 <h3>Claim your Central Florida service area</h3>
                 <p>
-                  Tell Kenny which counties and cities you cover. He checks whether that area is open
+                  Tell Kenneth which counties and cities you cover. He checks whether that area is open
                   for an exclusive HVAC partner.
                 </p>
               </li>
@@ -220,7 +227,7 @@ export default function Home() {
               <h2>A flat monthly retainer, plus the ad budget you control.</h2>
               <p className="lede">
                 Citrus Leads is a month-to-month subscription. Pricing depends on your service area
-                and lead goal, so Kenny quotes it after a free market check.
+                and lead goal, so Kenneth quotes it after a free market check.
               </p>
               <a className="btn btn-primary" href="#consult">
                 Get Custom Area Pricing
@@ -250,7 +257,7 @@ export default function Home() {
           <div className="wrap consult-grid">
             <div>
               <p className="eyebrow eyebrow-light">Free market check</p>
-              <h2>Tell Kenny where you work and how many leads you want.</h2>
+              <h2>Tell Kenneth where you work and how many leads you want.</h2>
               <p className="lede lede-light">
                 Share your shop details and he will follow up with area availability and custom
                 pricing. Prefer to talk now? Call{" "}
@@ -258,7 +265,7 @@ export default function Home() {
                 <a href="mailto:kenny@citrusleads.com">kenny@citrusleads.com</a>.
               </p>
               <div className="founder-card">
-                <p className="founder-name">Kenny Mitchell</p>
+                <p className="founder-name">Kenneth Mitchell</p>
                 <p>Founder, Citrus Leads</p>
                 <p>Orlando & Central Florida</p>
               </div>
@@ -295,13 +302,15 @@ export default function Home() {
             <a href="mailto:kenny@citrusleads.com">kenny@citrusleads.com</a>
             <a href="tel:+13217490116">(321) 749-0116</a>
           </div>
-          <p className="copyright">© 2026 Citrus Leads</p>
+          <Suspense fallback={<p className="copyright">© Citrus Leads</p>}>
+            <Copyright />
+          </Suspense>
         </div>
       </footer>
 
       <div className="mobile-bar">
         <a className="btn btn-call" href="tel:+13217490116">
-          Call Kenny
+          Call Kenneth
         </a>
         <a className="btn btn-primary" href="#consult">
           Market Check
