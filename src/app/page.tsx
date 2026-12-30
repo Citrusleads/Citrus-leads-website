@@ -1,5 +1,12 @@
+import { Suspense } from "react";
+import { io } from "next/cache";
 import { InquiryForm } from "@/components/InquiryForm";
 import { MobileMenu } from "@/components/MobileMenu";
+
+async function Copyright() {
+  await io();
+  return <p className="copyright">© {new Date().getFullYear()} Citrus Leads</p>;
+}
 
 const faqs = [
   {
@@ -295,7 +302,9 @@ export default function Home() {
             <a href="mailto:kenny@citrusleads.com">kenny@citrusleads.com</a>
             <a href="tel:+13217490116">(321) 749-0116</a>
           </div>
-          <p className="copyright">© 2026 Citrus Leads</p>
+          <Suspense fallback={<p className="copyright">© Citrus Leads</p>}>
+            <Copyright />
+          </Suspense>
         </div>
       </footer>
 

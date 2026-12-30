@@ -483,6 +483,11 @@ h2 {
   color: var(--ink);
 }
 
+.confirm-card {
+  scroll-margin-top: 5.5rem;
+  scroll-margin-bottom: 6.5rem;
+}
+
 .confirm-card h3 {
   margin: 0.35rem 0 0.75rem;
 }
