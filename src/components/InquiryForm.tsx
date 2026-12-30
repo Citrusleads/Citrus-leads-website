@@ -52,12 +52,12 @@ export function InquiryForm() {
         <p className="eyebrow">Ready to send</p>
         <h3>Thanks, {submitted.name.split(" ")[0]}.</h3>
         <p>
-          Your shop details are ready. Email Kenny with the prefilled request, or call him now to
+          Your shop details are ready. Email Kenneth with the prefilled request, or call him now to
           review your Central Florida service area and a month-to-month plan.
         </p>
         <div className="confirm-actions">
           <a className="btn btn-primary btn-block" href={buildInquiryMailto(submitted)}>
-            Email Kenny your details
+            Email Kenneth your details
           </a>
           <a className="btn btn-call btn-block" href="tel:+13217490116">
             Call (321) 749-0116

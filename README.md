@@ -2,7 +2,7 @@
 
 Public website for Citrus Leads, a month-to-month lead-generation subscription for independent HVAC companies in Orlando and Central Florida.
 
-- Founder: Kenny Mitchell
+- Founder: Kenneth Mitchell
 - Service area: Orange, Seminole, Osceola, and Brevard counties
 - Email: kenny@citrusleads.com
 - Phone: (321) 749-0116
@@ -14,7 +14,7 @@ npm install
 npm run dev
 ```
 
-The consultation form validates the shop details, then opens a prefilled email to Kenny or a click-to-call link. The site stores no inquiry data.
+The consultation form validates the shop details, then opens a prefilled email to Kenneth or a click-to-call link. The site stores no inquiry data.
 
 ## Production build
 
