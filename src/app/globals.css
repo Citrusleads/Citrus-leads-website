@@ -270,9 +270,7 @@ h2 {
 .price-card,
 .inquiry-form,
 .confirm-card,
-.founder-card,
-.feature-grid article,
-.steps li {
+.founder-card {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 0;
@@ -388,7 +386,7 @@ h2 {
 .steps,
 .feature-grid {
   display: grid;
-  gap: 1rem;
+  gap: 1.75rem;
   padding: 0;
   margin: 0;
   list-style: none;
@@ -396,7 +394,21 @@ h2 {
 
 .steps li,
 .feature-grid article {
-  padding: 1.4rem;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+@media (min-width: 800px) {
+  .steps {
+    gap: 2rem;
+  }
+
+  .feature-grid {
+    row-gap: 2.5rem;
+    column-gap: 1.75rem;
+  }
 }
 
 .steps span {
